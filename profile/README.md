@@ -1,40 +1,28 @@
 # SR Web Studio
 
-We're a small senior software team — three of us — and these days most of what we build is AI: LLM integrations, agents, MCP servers and RAG systems, along with the full web, mobile or SaaS product around them.
+A small web studio in Bangladesh, founded by [Md Salim Rana](https://github.com/ranasaliminfo) in 2020. We're three people: developers and a designer. Salim writes the code himself and is the client's contact from start to finish.
 
-We usually work as an embedded remote engineering team: a fixed monthly engagement, inside your workflow, with the same ownership as in-house developers. You deal directly with the people writing the code.
+## What we do
 
-## What we build
+- **Swoogo**: event websites, custom JavaScript and Twig, registration emails, webhooks, API integrations and event migration
+- **Web apps and backends**: dashboards, admin panels, APIs and MVPs with TypeScript, Node or Bun, SvelteKit, Next.js or Nuxt, and Postgres
+- **AI features**: LLM APIs, agents and MCP servers, built into web apps
+- **Vibe-coded apps**: finishing, fixing and deploying apps built with Lovable, Bolt or Cursor
+- **3D**: three.js landing pages, product viewers and configurators; Blender modelling, animation and AI-driven video
 
-- AI features, agents, MCP servers, RAG systems and chatbots
-- SaaS MVPs and full product builds
-- Cross-platform mobile and web apps
-- Architecture, deployment and ongoing engineering
-
-Our clients are spread across the Netherlands, Spain, the US and Australia. Through long-term work with RebelsLab and Zephyr Events, we've delivered for clients like Intuit, University of Wollongong, ACU, Notre Dame Australia, Constellar and BW Events, among many others.
-
-## How we work
-
-- **Embedded team** — we join as a client's dedicated remote engineering team on a fixed monthly basis
-- **Product partner** — focused builds for AI features, agents, MCP servers, RAG systems, or a full SaaS MVP
-
-We work in whatever stack you already use and deploy to your own infrastructure.
-
-## Stack
-
-- **AI** — LLM integration (Anthropic, OpenAI, Gemini, Cloudflare Workers AI), agents, MCP servers, RAG, chatbots, automation
-- **Web** — React, Next.js, Vue, Nuxt, Svelte/SvelteKit, TypeScript, Tailwind
-- **Backend** — Node.js, NestJS, Hono, REST and GraphQL
-- **Mobile** — cross-platform with Capacitor
-- **Cloud** — Cloudflare (Workers, D1, R2, Queues), AWS, DigitalOcean, Docker, Kubernetes
+We often work as a client's remote development team on a fixed monthly basis, inside their workflow. That's how we worked with RebelsLab (Netherlands) and Zephyr Events (Spain), and how we work with Uniloop (Australia) today. Most of that code is private.
 
 ## Open source
 
-- [grok-build-unofficial](https://github.com/sr-web-studio/grok-build-unofficial) — unofficial VS Code chat UI for the Grok Build CLI
+- [opencode-vscode](https://github.com/sr-web-studio/opencode-vscode): unofficial VS Code client for OpenCode, with sessions that live on your OpenCode server
+- [grok-build-unofficial](https://github.com/sr-web-studio/grok-build-unofficial): unofficial VS Code chat UI for the Grok Build CLI
+
+## Demos (concept work)
+
+- [Aura One](https://3d-landing.srwebstudio.com): 3D headphone landing page
+- [Nord & Oak](https://3d-configurator.srwebstudio.com): 3D armchair configurator
+- [Halden Roam](https://3d-exploded-view.srwebstudio.com): 3D exploded view of a speaker
 
 ## Contact
 
-- Website: [srwebstudio.com](https://srwebstudio.com)
-- Founder: [Md Salim Rana](https://github.com/ranasaliminfo)
-
-If you're thinking about adding AI to a product, building something new, or bringing on a small senior team, feel free to reach out. We're happy to talk it through.
+[srwebstudio.com](https://srwebstudio.com)
