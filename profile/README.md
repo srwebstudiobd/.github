@@ -1,28 +1,29 @@
+![SR Web Studio](./banner-github-org-1280x640.png)
+
 # SR Web Studio
 
-A small web studio in Bangladesh, founded by [Md Salim Rana](https://github.com/ranasaliminfo) in 2020. We're three people: developers and a designer. Salim writes the code himself and is the client's contact from start to finish.
+A founder-led software engineering studio founded in 2020 by [Md Salim Rana](https://github.com/ranasaliminfo). Built by the people you talk to — no account managers and no handovers to juniors.
 
-## What we do
+We operate as a quiet, senior engineering bench for international agencies, technical consultancies, event-tech firms, and product brands. Our workflow is heavily AI-assisted with full human control over architecture, tests, and code review.
 
-- **Swoogo**: event websites, custom JavaScript and Twig, registration emails, webhooks, API integrations and event migration
-- **Web apps and backends**: dashboards, admin panels, APIs and MVPs with TypeScript, Node or Bun, SvelteKit, Next.js or Nuxt, and Postgres
-- **AI features**: LLM APIs, agents and MCP servers, built into web apps
-- **Vibe-coded apps**: finishing, fixing and deploying apps built with Lovable, Bolt or Cursor
-- **3D**: three.js landing pages, product viewers and configurators; Blender modelling, animation and AI-driven video
+## Core engineering disciplines
 
-We often work as a client's remote development team on a fixed monthly basis, inside their workflow. That's how we worked with RebelsLab (Netherlands) and Zephyr Events (Spain), and how we work with Uniloop (Australia) today. Most of that code is private.
+- **Dedicated Web & Software Engineering:** custom web apps, multi-tenant portals, operational dashboards, API & legacy integrations, and production-hardening AI/vibe-coded MVPs.
+- **Swoogo & Cvent Event-Tech:** custom themes, Twig templates, JS extensions, two-way CRM/SIS syncs, third-party payment integrations, SMS/WhatsApp & Apple/Google Wallet passes, and multi-client dashboards.
+- **Interactive 3D Websites:** browser-native Three.js product configurators, annotated exploded views, and flagship 3D launch pages optimized for 60fps mobile performance.
+
+## Live demos
+
+- [Swoogo Extensions & Control Plane](https://swoogo-demo.srwebstudio.com/)
+- [Nord & Oak — 3D Product Configurator](https://3d-configurator.srwebstudio.com/)
+- [Halden Roam — Interactive 3D Exploded View](https://3d-exploded-view.srwebstudio.com/)
+- [Aura One — Flagship 3D Launch Page](https://3d-landing.srwebstudio.com/)
 
 ## Open source
 
-- [opencode-vscode](https://github.com/sr-web-studio/opencode-vscode): unofficial VS Code client for OpenCode, with sessions that live on your OpenCode server
-- [grok-build-unofficial](https://github.com/sr-web-studio/grok-build-unofficial): unofficial VS Code chat UI for the Grok Build CLI
-
-## Demos (concept work)
-
-- [Aura One](https://3d-landing.srwebstudio.com): 3D headphone landing page
-- [Nord & Oak](https://3d-configurator.srwebstudio.com): 3D armchair configurator
-- [Halden Roam](https://3d-exploded-view.srwebstudio.com): 3D exploded view of a speaker
+- [opencode-vscode](https://github.com/srwebstudiobd/opencode-vscode)
+- [grok-build-unofficial](https://github.com/srwebstudiobd/grok-build-unofficial)
 
 ## Contact
 
-[srwebstudio.com](https://srwebstudio.com)
+[srwebstudio.com](https://srwebstudio.com) · [support@srwebstudio.com](mailto:support@srwebstudio.com) · [LinkedIn](https://www.linkedin.com/company/90660025/)
